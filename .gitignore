@@ -1,0 +1,97 @@
+# Garbage Image Classification Project - .gitignore
+
+# Python
+__pycache__/
+*.py[cod]
+*$py.class
+*.so
+.Python
+build/
+develop-eggs/
+dist/
+downloads/
+eggs/
+.eggs/
+lib/
+lib64/
+parts/
+sdist/
+var/
+wheels/
+pip-wheel-metadata/
+share/python-wheels/
+*.egg-info/
+.installed.cfg
+*.egg
+MANIFEST
+
+# Virtual Environments
+venv/
+ENV/
+env/
+.venv
+
+# IDE
+.vscode/
+.idea/
+*.swp
+*.swo
+*~
+.DS_Store
+
+# Jupyter Notebook
+.ipynb_checkpoints
+*.ipynb
+
+# Dataset
+data/raw/
+data/processed/
+data/augmented/
+
+# Models (keep model architecture but exclude large .h5 files)
+models/*.h5
+models/*.pkl
+*.h5
+*.pkl
+
+# Results
+results/
+logs/
+
+# Kaggle credentials
+.kaggle/
+kaggle.json
+
+# Temporary files
+tmp/
+temp/
+*.tmp
+
+# Environment variables
+.env
+.env.local
+
+# OS files
+*.DS_Store
+Thumbs.db
+
+# Cache
+.cache/
+*.cache
+
+# TensorFlow/Keras
+.keras/
+
+# Logs
+*.log
+logging.log
+
+# Testing
+.pytest_cache/
+.coverage
+htmlcov/
+
+# Misc
+*.zip
+*.tar.gz
+*.rar

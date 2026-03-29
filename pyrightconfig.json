@@ -1,0 +1,10 @@
+{
+  "typeCheckingMode": "basic",
+  "reportMissingImports": false,
+  "reportMissingModuleSource": false,
+  "reportMissingTypeStubs": false,
+  "reportUnusedImport": true,
+  "pythonVersion": "3.13",
+  "pythonPlatform": "Windows",
+  "venvPath": "."
+}
